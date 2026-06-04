@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "LqI5mt3wFWDjDXgefFQSb"
+uri = "file://artifacts/portfolio/src/assets/images/train-system.png"
+type = "image"
+title = "Train Accident Prevention System"
+
+[[generated]]
+id = "fHyEMY1q553Hk-CtFaX_d"
+uri = "file://artifacts/portfolio/src/assets/images/waste-system.png"
+type = "image"
+title = "Smart Waste Management System"
+
+[[generated]]
+id = "m-7vT-cvb5FVCzivUmFcr"
+uri = "file://artifacts/portfolio/src/assets/images/crop-system.png"
+type = "image"
+title = "Smart Crop Monitoring System"
