@@ -5,7 +5,7 @@ const achievements = [
   {
     icon: <Users className="text-primary" />,
     title: "E-CELL Club",
-    role: "Founding Team Member",
+    role: "President",
     desc: "Training & Placement Club, GLA Gr. Noida (2024)"
   },
   {

@@ -115,6 +115,7 @@ export default function HeroSection() {
   const [typedText, setTypedText] = useState('');
   const roles = [
     'B.Tech CSE Student',
+    'E-Cell President',
     'Embedded Systems Builder',
     'IoT Engineer',
     'AI/ML Enthusiast',
@@ -173,7 +174,7 @@ export default function HeroSection() {
             transition={{ delay: 0.3 }}
             className="text-primary font-mono tracking-widest uppercase mb-4 text-sm md:text-base"
           >
-            Hello World, I am
+            WELCOME TO MY CREATIVE SPACE | I AM
           </motion.p>
 
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-display font-bold text-white mb-6 leading-tight">
